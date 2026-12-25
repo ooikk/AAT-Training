@@ -21,13 +21,17 @@
 
 https://randomnerdtutorials.com/esp8266-pinout-reference-gpios/      
 
+<img width="100%" height="auto" alt="NodeMCU v3" src="https://github.com/user-attachments/assets/946d93b1-6ec5-44e2-a6b2-f345f96583a9" />
+
+https://blog.mcuconnect.com/2024/01/understanding-esp8266-nodemcu-v3-pinout.html
+
 <img width="834" height="729" alt="image" src="https://github.com/user-attachments/assets/228ed752-c6e9-4d9f-9287-f6236ec5200f" />     
 
 https://lastminuteengineers.com/esp8266-pinout-reference/
 
-<img width="100%" height="auto" alt="NodeMCU v3" src="https://github.com/user-attachments/assets/946d93b1-6ec5-44e2-a6b2-f345f96583a9" />
 
-https://blog.mcuconnect.com/2024/01/understanding-esp8266-nodemcu-v3-pinout.html
+
+[NodeMCU ESP8266 Detailed Review](https://www.make-it.ca/nodemcu-details-specifications/)
 
 
 **2.0 For ESP32**    
