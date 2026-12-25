@@ -31,7 +31,8 @@ https://randomnerdtutorials.com/esp8266-pinout-reference-gpios/
 
 https://lastminuteengineers.com/esp8266-pinout-reference/
 
-<img width="50%" height="auto" alt="NodeMCU-pinouts-english" src="https://github.com/user-attachments/assets/e4f56b65-a925-4d17-aa55-5082a7f490d6" />
+<img width="100%" height="auto" alt="NodeMCU-pinouts-english" src="https://github.com/user-attachments/assets/e4f56b65-a925-4d17-aa55-5082a7f490d6" />
+
 
 
 [NodeMCU ESP8266 Detailed Review](https://www.make-it.ca/nodemcu-details-specifications/)
