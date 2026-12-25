@@ -25,7 +25,7 @@ https://randomnerdtutorials.com/esp8266-pinout-reference-gpios/
 
 https://lastminuteengineers.com/esp8266-pinout-reference/
 
-<img width="60%" height="auto" alt="NodeMCU v3" src="https://github.com/user-attachments/assets/946d93b1-6ec5-44e2-a6b2-f345f96583a9" />
+<img width="100%" height="auto" alt="NodeMCU v3" src="https://github.com/user-attachments/assets/946d93b1-6ec5-44e2-a6b2-f345f96583a9" />
 
 https://blog.mcuconnect.com/2024/01/understanding-esp8266-nodemcu-v3-pinout.html
 
